@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#fff8ea" />
+    <title>Paper Pet Playland · Duckling Rescue</title>
+    <meta
+      name="description"
+      content="Meet Sunny, your little duckling. Play at the pond, decorate a cozy room, and visit the vet together."
+    />
+    <link rel="icon" href="data:," />
+    <script type="module" crossorigin src="./assets/index-DpKXx4KU.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B3qVFMVm.css">
+  
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Paper Pet Playland · Duckling Rescue" />
+    <meta property="og:description" content="Care for Sunny, play at the pond, and decorate a cozy home for your duckling." />
+    <meta property="og:url" content="https://guy-meiri.github.io/paper-pet-playland/" />
+    <meta property="og:image" content="https://guy-meiri.github.io/paper-pet-playland/preview.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>window.playlandArt = {"pond.png":"./art/pond-aaf232e21e.webp","portrait.png":"./art/portrait-99642012cd.webp","rooms.png":"./art/rooms-df5681fc7a.webp","care.png":"./art/care-62dafbe8ac.webp","clinic.png":"./art/clinic-3f2f7e3ba9.webp","clinic-portrait.png":"./art/clinic-portrait-654648bc86.webp","gifts.png":"./art/gifts-554a5fabf4.webp","items.png":"./art/items-520239c1b1.webp","furniture.jpg":"./art/furniture-f635c336eb.webp","house.jpg":"./art/house-175a764c5a.webp","toys.jpg":"./art/toys-48a1120f7d.webp","extras.jpg":"./art/extras-5c652bb08a.webp","garden.jpg":"./art/garden-e193b257e9.webp","food.jpg":"./art/food-9c20adf370.webp","duck.jpg":"./art/duck-5a80617fa3.webp"}</script>
+  </head>
+  <body>
+    <main id="game" data-room="pond">
+      <div id="landscape" aria-hidden="true"></div>
+      <div id="decorations"></div>
+      <div id="ambient" aria-hidden="true"></div>
+      <div id="stage"></div>
+      <div id="wearable" aria-hidden="true" hidden></div>
+      <div id="instrument" aria-hidden="true" hidden></div>
+      <div id="night"></div>
+      <button id="pet" aria-label="Pet your duckling"></button>
+      <button id="thought" aria-label="Give a cuddle"></button>
+      <div id="ball" aria-hidden="true" hidden></div>
+      <div id="effects" aria-hidden="true"></div>
+      <header>
+        <button class="paper" id="profile" aria-label="Duckling profile">
+          <span id="portrait"></span>
+          <span id="info"
+            ><span id="nameRow"><b id="name"></b><span id="edit"></span></span><span id="hearts"></span
+          ></span>
+        </button>
+        <nav aria-label="Choose a place">
+          <button class="round" id="prev" aria-label="Previous place"></button>
+          <button class="paper" id="place" aria-label="Choose a place">
+            <span id="location"></span>
+          </button>
+          <button class="round" id="next" aria-label="Next place"></button>
+        </nav>
+        <div id="tools">
+          <button class="round" id="clinicLink"></button>
+          <button class="round" id="sound"></button>
+          <button class="round" id="settings" aria-label="Settings"></button>
+        </div>
+      </header>
+      <div id="message" role="status" aria-live="polite" hidden></div>
+      <footer>
+        <button id="book" class="side"><span>Gifts</span></button>
+        <div id="dock" class="paper dock" aria-label="Duckling care"></div>
+        <div id="vetDock" class="paper dock" aria-label="Vet tools" hidden></div>
+        <button id="decorate" class="side"><span>Decorate</span></button>
+      </footer>
+      <div id="activity" hidden></div>
+      <dialog id="modal" aria-labelledby="title"></dialog>
+    </main>
+  </body>
+</html>
